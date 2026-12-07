@@ -37,7 +37,7 @@ DOCUMENT = WINDOW.document
 
 APP_WIDTH = 1050
 APP_HEIGHT = 700
-EXAMPLE_URL = "apps/assets/charizard-spritesheet.png"
+EXAMPLE_URL = "apps/assets/fire-fox-spritesheet.png"
 # Single canonical URL. Relative, same-origin, no crossOrigin.
 # The app is exec'd text, it has no file base, so this resolves
 # against the page URL. Sandbox and ?app= are the same page
